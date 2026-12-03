@@ -1,0 +1,8 @@
+--1. 30
+--2. Max 15.95, Min 3.5
+--3. Average rating 3.81
+--4. 144
+--5. 3083.24
+--6. 125
+--7. * = 180, phone = 124; Some customers did not enter their phone number when they registered
+--8. 13
